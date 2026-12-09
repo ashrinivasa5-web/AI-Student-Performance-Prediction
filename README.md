@@ -1,5 +1,5 @@
 \
-"**AI-Powered Student Performance Prediction platform**" this is our problem statement understand this statement briefly , then what are the features or additional features  to add in this problem statement.
+"**AI-Powered Student Performance Prediction and Career guidance"
 
 subject like wise as in VTU CSE 2022 scheme subjects like computer network, theory of computation, artificial intelligence, software engineering, research methodology, environmental studies are the subjects to internal assessments.
 
