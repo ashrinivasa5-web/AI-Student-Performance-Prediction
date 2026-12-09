@@ -1,0 +1,6 @@
+{
+  "name": "EduPredict AI - Student Performance & Career Guidance",
+  "description": "An intelligent student performance prediction, explainable academic analytics, and AI-driven career guidance platform for engineering students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
